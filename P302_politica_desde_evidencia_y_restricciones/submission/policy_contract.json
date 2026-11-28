@@ -1,0 +1,19 @@
+{
+  "policy_id": "P1",
+  "decision_owner": "Coordinacion academica",
+  "decision_cadence": "Antes de asignar los cupos del periodo",
+  "execution_mode": "Revision humana",
+  "objective": "Mayor valor hipotetico entre alternativas con piso por grado",
+  "total_slots": 40,
+  "min_slots_per_grade": 8,
+  "allocation": {
+    "1": 8,
+    "2": 24,
+    "3": 8
+  },
+  "exception_rule": "Suspender y recalcular si cambia capacidad o el piso",
+  "review_trigger": "Nuevas estimaciones, capacidad o resultados de implementacion",
+  "outcome_metric": "Cupos ejecutados y resultados educativos por grado",
+  "evidence_status": "Los cupos, valores esperados y alternativas son parámetros hipotéticos diseñados para una comparación controlada de políticas; no representan estimaciones publicadas.",
+  "limitation": "No estima efectos reales de Project STAR; usa parametros hipoteticos del taller"
+}
