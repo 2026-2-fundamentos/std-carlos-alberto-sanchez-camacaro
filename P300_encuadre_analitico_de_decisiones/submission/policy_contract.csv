@@ -1,0 +1,2 @@
+policy_id,decision_owner,decision_cadence,execution_mode,objective,capacity_constraint,exposure_safeguard,exception_rule,review_trigger,outcome_metric
+P2,Responsable de campana,Antes de cada campana,Aprobacion humana y ejecucion por lotes,Maximizar valor neto esperado sujeto a capacidad y exposicion,contacts <= 1000,high_contact_share <= 0.35,No ejecutar si se exceden limites; volver a politica sin contacto,"Revisar al cambiar costes, capacidad, conversion o exposicion",Conversion observada y valor neto; controlar exposicion y bajas
