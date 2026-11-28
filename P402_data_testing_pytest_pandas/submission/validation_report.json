@@ -1,0 +1,82 @@
+{
+  "invalid_date.csv": {
+    "valid": false,
+    "row_count": 2,
+    "checks": {
+      "schema": true,
+      "nonempty": true,
+      "not_null": true,
+      "numeric_finite": true,
+      "integer_values": true,
+      "positive_ids": true,
+      "nonnegative_production": true,
+      "valid_dates": false,
+      "unique_key": true
+    },
+    "errors": [
+      "valid_dates"
+    ]
+  },
+  "invalid_duplicate_key.csv": {
+    "valid": false,
+    "row_count": 2,
+    "checks": {
+      "schema": true,
+      "nonempty": true,
+      "not_null": true,
+      "numeric_finite": true,
+      "integer_values": true,
+      "positive_ids": true,
+      "nonnegative_production": true,
+      "valid_dates": true,
+      "unique_key": false
+    },
+    "errors": [
+      "unique_key"
+    ]
+  },
+  "invalid_negative_production.csv": {
+    "valid": false,
+    "row_count": 2,
+    "checks": {
+      "schema": true,
+      "nonempty": true,
+      "not_null": true,
+      "numeric_finite": true,
+      "integer_values": true,
+      "positive_ids": true,
+      "nonnegative_production": false,
+      "valid_dates": true,
+      "unique_key": true
+    },
+    "errors": [
+      "nonnegative_production"
+    ]
+  },
+  "invalid_schema.csv": {
+    "valid": false,
+    "row_count": 2,
+    "checks": {
+      "schema": false
+    },
+    "errors": [
+      "schema"
+    ]
+  },
+  "machine_throughput_export.csv": {
+    "valid": true,
+    "row_count": 18350,
+    "checks": {
+      "schema": true,
+      "nonempty": true,
+      "not_null": true,
+      "numeric_finite": true,
+      "integer_values": true,
+      "positive_ids": true,
+      "nonnegative_production": true,
+      "valid_dates": true,
+      "unique_key": true
+    },
+    "errors": []
+  }
+}
