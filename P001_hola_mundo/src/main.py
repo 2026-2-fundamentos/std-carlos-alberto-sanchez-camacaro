@@ -1,8 +1,9 @@
-def pregunta_01():
-
-    raise NotImplementedError
+"""Saludos en dos idiomas."""
 
 
-def pregunta_02():
+def pregunta_01() -> str:
+    return "Hola mundo cruel!"
 
-    raise NotImplementedError
+
+def pregunta_02() -> str:
+    return "Hello cruel world!"
