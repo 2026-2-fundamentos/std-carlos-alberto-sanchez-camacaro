@@ -1,0 +1,7 @@
+round_id,strategy,budget_units,detection_probability
+1,probability_times_detection,6,0.384
+1,prior_only,6,0.37600000000000006
+1,cell_id_order,6,0.184
+2,probability_times_detection,6,0.225974025974026
+2,prior_only,6,0.19350649350649352
+2,cell_id_order,6,0.1116883116883117

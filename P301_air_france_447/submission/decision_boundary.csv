@@ -1,0 +1,2 @@
+scope,decision_owner,objective,capacity_rule,update_rule,contingency,limitations
+Caso pedagogico: no reconstruye la busqueda historica real,Coordinacion de busqueda,Maximizar probabilidad de deteccion,Una unidad por celda; sin repeticiones dentro de una ronda,Tras resultado negativo: posterior proporcional a prior por probabilidad de no deteccion,Recalcular despues de cada ronda; no ejecutar siguiente ronda con informacion desactualizada,"Sin tiempo de viaje, costes heterogeneos ni dependencia entre detecciones"
