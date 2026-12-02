@@ -26,3 +26,5 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+
+SELECT * FROM tbl1 ORDER BY c14, K1 LIMIT 5;
